@@ -1,0 +1,8 @@
+
+.contenedor-pagina {
+    height: 100vh;
+    background-color: #efeef0;
+    display: flex;
+    justify-content: center;
+    align-items: center; /*lUIS PABLO GOMEZ -CARNET 0910-26-2041 - 24/05/2026*/
+}
